@@ -20,7 +20,7 @@ Biophysically realistic, single-neuron models with passive dendrites and active 
 Biophysically realistic, single-neuron models with active conductances everywhere.
 1. [Technical white paper](http://help.brain-map.org/download/attachments/8323525/BiophysModelAllActive.pdf)
 
-### GLIF
+#### GLIF
 Generalized leaky integrate-and-fire single-neuron models.
 1. [Technical white paper](http://help.brain-map.org/download/attachments/8323525/GLIFModels.pdf)
 
